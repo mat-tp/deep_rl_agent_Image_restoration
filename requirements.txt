@@ -1,0 +1,10 @@
+torch
+torchvision
+torchaudio
+numpy
+pandas
+matplotlib
+tqdm
+scikit-learn
+scikit-image
+ttkthemes
